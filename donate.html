@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Donate - Ủng hộ dự án</title>
-	<link rel="icon" type="image/png" href="Logo_01.png">
+    <link rel="icon" type="image/png" href="Logo_01.png">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
 
@@ -48,6 +48,40 @@
             font-size: 15px;
             line-height: 1.5;
             margin-bottom: 25px;
+        }
+
+        /* Căn giữa nút Buy Me a Coffee */
+        .bmc-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        /* Đường kẻ ngăn cách có chữ OR ở giữa */
+        .divider {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: #9ca3af;
+            font-size: 13px;
+            font-weight: 600;
+            margin: 20px 0;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .divider:not(:empty)::before {
+            margin-right: 12px;
+        }
+
+        .divider:not(:empty)::after {
+            margin-left: 12px;
         }
 
         .qr-container {
@@ -147,10 +181,19 @@
 <body>
 
     <div class="donate-card">
-		<img src="Logo_01.png" width="75" height="75"/></a>
+        <img src="Logo_01.png" width="75" height="75" alt="Logo"/>
         <h2 class="title">Buy me a Potion 🍾</h2>
         <p class="subtitle">Sự ủng hộ của bạn là động lực rất lớn để FFFCVN tiếp tục phát triển.</p>
 
+        <!-- Phần nút Buy Me a Coffee -->
+        <div class="bmc-container">
+            <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="fffcvn" data-color="#FFDD00" data-emoji="🍾" data-font="Cookie" data-text="Buy me a potion" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff"></script>
+        </div>
+
+        <!-- Đường kẻ ngăn cách có chữ OR -->
+        <div class="divider">OR</div>
+
+        <!-- Phần QR chuyển khoản -->
         <div class="qr-container">
             <!-- Thay link ảnh bằng link ảnh mã QR thực tế của bạn -->
             <img src="MyQR.jpg" width="339" height="400" alt="IMG_8993"/>
