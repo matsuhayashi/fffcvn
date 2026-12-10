@@ -465,7 +465,7 @@
   <div class="layout-wrapper">
     <!-- Cột bên trái: Lọc theo Game -->
     <aside class="sidebar">
-      <div class="sidebar-title">Danh mục Game</div>
+      <div class="sidebar-title">Category</div>
       <ul class="tag-list" id="tagList"></ul>
     </aside>
 
@@ -541,7 +541,7 @@
       card.className = 'album-card';
 
       const actionHref = album.downloadUrl || album.coverUrl;
-      const actionLabel = album.downloadUrl ? 'Tải Album' : 'Xem ảnh bìa';
+      const actionLabel = album.downloadUrl ? 'Download' : 'Pending...';
 
       const vgmdbHtml = album.vgmdbUrl
         ? `<a class="vgmdb-btn" href="${album.vgmdbUrl}" target="_blank" rel="noopener noreferrer" title="Xem thông tin trên VGMDB.net">
@@ -580,7 +580,7 @@
       let html = `
         <li>
           <button class="tag-btn ${activeTag === 'ALL' ? 'active' : ''}" data-tag="ALL">
-            <span>Tất cả Album</span>
+            <span>All Albums</span>
             <span class="tag-count">${allAlbums.length}</span>
           </button>
         </li>
