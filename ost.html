@@ -359,7 +359,35 @@
       height: 28px;
       object-fit: contain;
     }
+	.format-badges {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto; /* Đẩy logo format sát sang lề phải của thẻ cho gọn */
+    }
 
+    .format-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 36px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--card-border);
+      background: var(--hover-bg);
+    }
+
+    .format-badge img {
+      height: 22px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Tự động đảo màu logo FLAC_logo_inverted.png khi bật giao diện Sáng để không bị chìm trên nền trắng */
+    :root[data-theme="light"] .format-badge img[data-format="FLAC"] {
+      filter: invert(1);
+    }
     .status-message {
       text-align: center;
       padding: 60px 20px;
@@ -537,17 +565,39 @@
     }
 
     function createAlbumCard(album) {
+      const FORMAT_LOGOS = {
+      'FLAC': './FLAC_logo_inverted.png',
+      'MP3': './MP3_logo.png'
+    };
+
+    function createAlbumCard(album) {
       const card = document.createElement('article');
       card.className = 'album-card';
 
       const actionHref = album.downloadUrl || album.coverUrl;
-      const actionLabel = album.downloadUrl ? 'Download' : 'Pending...';
+      const actionLabel = album.downloadUrl ? 'Download' : '...';
 
       const vgmdbHtml = album.vgmdbUrl
         ? `<a class="vgmdb-btn" href="${album.vgmdbUrl}" target="_blank" rel="noopener noreferrer" title="Xem thông tin trên VGMDB.net">
              <img src="./vgmdb.webp" alt="VGMDB" onerror="this.outerHTML='VGM'" />
            </a>`
         : '';
+
+      // Tạo danh sách logo format (hỗ trợ cả chuỗi "FLAC" lẫn mảng ["FLAC", "MP3"])
+      let formatsHtml = '';
+      if (album.formats && album.formats.length > 0) {
+        const badges = album.formats.map(fmt => {
+          const upperFmt = fmt.toUpperCase();
+          const logoSrc = FORMAT_LOGOS[upperFmt];
+          if (logoSrc) {
+            return `<span class="format-badge" title="Định dạng: ${upperFmt}">
+                      <img src="${logoSrc}" alt="${upperFmt}" data-format="${upperFmt}" onerror="this.outerHTML='${upperFmt}'" />
+                    </span>`;
+          }
+          return `<span class="format-badge" style="font-size: 0.78rem; font-weight: 700;">${upperFmt}</span>`;
+        }).join('');
+        formatsHtml = `<div class="format-badges">${badges}</div>`;
+      }
 
       card.innerHTML = `
         <div class="cover-wrapper">
@@ -558,6 +608,7 @@
           <div class="card-actions">
             <a class="download-btn" href="${actionHref}" target="_blank" rel="noopener noreferrer">${actionLabel}</a>
             ${vgmdbHtml}
+            ${formatsHtml}
           </div>
         </div>
       `;
@@ -674,6 +725,13 @@
           } else if (isObject && typeof value.tag === 'string' && value.tag.trim() !== '') {
             tags = [value.tag.trim()];
           }
+		  
+		  let formats = [];
+          if (isObject && value.format) {
+            formats = Array.isArray(value.format)
+              ? value.format.filter(Boolean)
+              : [String(value.format).trim()].filter(Boolean);
+          }
 
           return {
             id: key,
@@ -682,6 +740,7 @@
             coverUrl: isObject ? value.cover : value,
             downloadUrl: isObject ? value.download : null,
             vgmdbUrl: isObject ? value.vgmdb : null,
+			formats: formats,
             tags: tags
           };
         });
