@@ -384,9 +384,14 @@
       display: block;
     }
 
-    /* Tự động đảo màu logo FLAC_logo_inverted.png khi bật giao diện Sáng để không bị chìm trên nền trắng */
+    /* Đổi màu logo FLAC trắng sang vàng đồng (#d4af37) ở giao diện Tối */
+    .format-badge img[data-format="FLAC"] {
+      filter: brightness(0) saturate(100%) invert(73%) sepia(43%) saturate(653%) hue-rotate(8deg) brightness(93%) contrast(88%);
+    }
+
+    /* Đổi màu logo FLAC sang vàng đậm (#b48a1e) ở giao diện Sáng cho dễ đọc */
     :root[data-theme="light"] .format-badge img[data-format="FLAC"] {
-      filter: invert(1);
+      filter: brightness(0) saturate(100%) invert(53%) sepia(74%) saturate(464%) hue-rotate(8deg) brightness(91%) contrast(89%);
     }
     .status-message {
       text-align: center;
