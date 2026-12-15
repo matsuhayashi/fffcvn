@@ -3,7 +3,7 @@
     "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/3401-1190730769.webp",
     "download": "https://drive.google.com/drive/folders/1wStDoFOHUfxGjaCtVqpr3GP9b90NusvB?usp=sharing",
     "vgmdb": "https://vgmdb.net/album/3401",
-	"format": "FLAC",
+    "format": "FLAC",
     "tags": [
       "Square Enix Music"
     ]
@@ -12,7 +12,7 @@
     "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/SQEX-11148_SQkawaii__50634.webp",
     "download": "https://drive.google.com/drive/folders/1adp7MpSP0pCPc34SOYel6WLh6rw2ESrB?usp=sharing",
     "vgmdb": "https://vgmdb.net/album/144674",
-	"format": "FLAC",
+    "format": "FLAC",
     "tags": [
       "Square Enix Music"
     ]
@@ -21,14 +21,39 @@
     "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/01.webp",
     "download": "https://drive.google.com/drive/folders/1E8WPtV1EsPpep__5mEODIYPW6c0SQSWS?usp=sharing",
     "vgmdb": "https://vgmdb.net/album/48070",
-	"format": "FLAC",
-    "tags": ["Square Enix Music"]
+    "format": "FLAC",
+    "tags": [
+      "Square Enix Music"
+    ]
   },
   "A New World - Intimate Music From Final Fantasy Volume II": {
     "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/cover.webp",
     "download": "https://drive.google.com/drive/folders/1G7vXMuE8i9p7M9JE7cizQ_tgV-L9nxDo?usp=sharing",
     "vgmdb": "https://vgmdb.net/album/86598",
-	"format": "FLAC",
-    "tags": ["Square Enix Music"]
+    "format": "FLAC",
+    "tags": [
+      "Square Enix Music"
+    ]
+  },
+  "Final Fantasy IX House Grooves": {
+    "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/156690-c119771cb3de.webp",
+    "download": "https://drive.google.com/open?id=113pGH3oNhCRayChHH-BGmnj345R3cNMe&usp=drive_fs",
+    "vgmdb": "https://vgmdb.net/album/156690",
+    "format": "FLAC",
+    "tags": ["Final Fantasy IX"]
+  },
+  "Dissidia Duellum Final Fantasy Original Soundtrack PLUS": {
+    "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/ddffp.webp",
+    "download": "https://drive.google.com/open?id=1iW26sREjCyu2b3QXyp9NX1nmqa0Pts5R&usp=drive_fs",
+    "vgmdb": "https://vgmdb.net/album/165231",
+    "format": "FLAC",
+    "tags": ["Dissidia Final Fantasy"]
+  },
+  "A Decade of Final Fantasy XI: Vana'diel Festival 2012": {
+    "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/Decade_of_XI.webp",
+    "download": "https://drive.google.com/open?id=1fVy3VCg8ECh5pa_iqfhCOR0wBrS_-Xgw&usp=drive_fs",
+    "vgmdb": "https://vgmdb.net/album/36147",
+    "format": "FLAC",
+    "tags": ["Final Fantasy XI"]
   }
 }
