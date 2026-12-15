@@ -746,9 +746,18 @@
             vgmdbUrl: isObject ? value.vgmdb : null,
 			formats: formats,
             tags: tags
+			releaseTimestamp: isObject ? parseReleaseDate(value.releaseDate) : 0 //
           };
         });
-
+		
+		// Sắp xếp từ ngày phát hành gần nhất -> xa nhất (nếu cùng ngày thì xếp theo tên A-Z)
+        allAlbums.sort((a, b) => {
+          if (b.releaseTimestamp !== a.releaseTimestamp) {
+            return b.releaseTimestamp - a.releaseTimestamp;
+          }
+          return a.title.localeCompare(b.title, undefined, { numeric: true, sensitivity: 'base' });
+        });
+		
         renderSidebar();
         applyFilters();
       } catch (err) {
@@ -776,6 +785,18 @@
     });
 
     loadMoreBtn.addEventListener('click', () => renderBatch(false));
+
+	// Chuyển đổi chuỗi "dd/mm/yyyy" thành timestamp để sắp xếp chính xác
+    function parseReleaseDate(dateStr) {
+      if (!dateStr || typeof dateStr !== 'string') return 0;
+      const parts = dateStr.trim().split('/');
+      if (parts.length !== 3) return 0;
+      const day = parseInt(parts[0], 10);
+      const month = parseInt(parts[1], 10) - 1; // Tháng trong JS tính từ 0 đến 11
+      const year = parseInt(parts[2], 10);
+      const time = new Date(year, month, day).getTime();
+      return isNaN(time) ? 0 : time;
+    }
 
     init();
   </script>
