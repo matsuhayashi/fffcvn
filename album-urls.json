@@ -98,5 +98,55 @@
     "tags": [
       "Final Fantasy VII"
     ]
+  },
+  "Dissidia -Final Fantasy- Excerpts from the Original Soundtrack": {
+    "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/dffexcerpt.webp",
+    "download": "https://drive.google.com/open?id=1B2vrZHVuCcxK8PH6WIO7nqYteI5uixqY&usp=drive_fs",
+    "vgmdb": "https://vgmdb.net/album/14076",
+    "releaseDate": "25/08/2009",
+    "format": "MP3",
+    "tags": [
+      "Dissidia Final Fantasy"
+    ]
+  },
+  "Final Fantasy XIV Piano Collections - Till Dawn My Tears Flow": {
+    "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/ffxiv-tdmtf.webp",
+    "download": "https://drive.google.com/open?id=1osHSyzVNKjrOnF1DKAp5HUKjbVg3QBzq&usp=drive_fs",
+    "vgmdb": "https://vgmdb.net/album/162814",
+    "releaseDate": "14/10/2026",
+    "format": "FLAC",
+    "tags": [
+      "Final Fantasy XIV"
+    ]
+  },
+  "Pulse - Final Fantasy XIV Remix Album Vol. 3": {
+    "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/pulsev3.webp",
+    "download": "https://drive.google.com/open?id=1cWD9pnwRagnboPDBYkDu-rFoH2IWFvWt&usp=drive_fs",
+    "vgmdb": "https://vgmdb.net/album/162815",
+    "releaseDate": "14/10/2026",
+    "format": "FLAC",
+    "tags": [
+      "Final Fantasy XIV"
+    ]
+  },
+  "Stranger of Paradise - Final Fantasy Origin Original Soundtrack": {
+    "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/sopv1.webp",
+    "download": "https://drive.google.com/open?id=1bNYq3aTaDLxj1DXqzlzu18RHk_7LO2uq&usp=drive_fs",
+    "vgmdb": "https://vgmdb.net/album/117814",
+    "releaseDate": "",
+    "format": "23/03/2022",
+    "tags": [
+      "Stranger of Paradise"
+    ]
+  },
+  "Stranger of Paradise - Final Fantasy Origin Original Soundtrack Volume 2": {
+    "cover": "https://pub-f00a2e586c0a4c579f61ae9f0f57c4f2.r2.dev/sopv2.webp",
+    "download": "https://drive.google.com/open?id=1VvI6cn2GfcrD6TXIdhdRMXDaPSPVAi8W&usp=drive_fs",
+    "vgmdb": "https://vgmdb.net/album/127457",
+    "releaseDate": "16/063/2023",
+    "format": "FLAC",
+    "tags": [
+      "Stranger of Paradise"
+    ]
   }
 }
